@@ -1,4 +1,3 @@
-# Windows compilation steps
 ## Requiremets
 1. Visual Studio Build tools
 Download [Visual Studio build tools](https://visualstudio.microsoft.com/pl/downloads/#build-tools-for-visual-studio-2019).\
