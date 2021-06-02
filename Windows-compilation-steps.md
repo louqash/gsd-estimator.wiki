@@ -15,14 +15,13 @@ git clone --recursive https://github.com/srokadev/GSDEstimator.git
 cd GSDEstimator
 ```
 
-Then create build directory and run cmake
+Then create build directory and run cmake. This will generate appropriate scripts in build directory.
 ```bash
 mkdir build
-cd build
-cmake ..
+cmake -B build
 ```
 
-Now you can compile it using `MSBuild`
+Now you can compile it. This should start MSBuild and save executable in `build/Release` directory.
 ```bash
-msbuild GSDEstimator.sln /p:Configuration=Release
+cmake --build build --config Release
 ```
